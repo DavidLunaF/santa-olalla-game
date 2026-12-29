@@ -1,14 +1,17 @@
-# Santa Olalla · Primera manzana en 3D
+# Santa Olalla · El misterio del Conde Orgaz
 
-[**Leer las instrucciones**](instrucciones.md)
+¿Cómo se convierte un mapa de un pueblo de Toledo en un lugar que se puede recorrer a pie y en coche? Esta guía explica cómo se construyó Santa Olalla para el navegador, desde la primera calle hasta la iluminación nocturna y la carga por zonas en el móvil.
 
-Una guía en español para empezar a recrear un pueblo en el navegador. El recorrido empieza en la plaza, pasa por una esquina estrecha y acaba en la puerta de una casa.
+**[Leer la guía completa](instrucciones.md)**
 
-- [Conseguir cartografía de la zona](instrucciones.md#cartografia)
-- [Generar el plano de una calle ficticia con Node.js](instrucciones.md#ejemplo)
-- [Construir y probar la escena en 3D](instrucciones.md#escena)
-- [Medir el rendimiento y documentar los resultados](instrucciones.md#medir)
+| Si quieres… | Empieza por… |
+| --- | --- |
+| Conocer el proyecto | [El pueblo en cifras](instrucciones.md#pueblo) y [la cronología](instrucciones.md#historia) |
+| Generar calles y edificios | [De OpenStreetMap y Catastro a la escena 3D](instrucciones.md#generacion) |
+| Resolver problemas de escala y colisión | [El Ayuntamiento, la avenida y la piscina](instrucciones.md#ajustes) |
+| Entender qué mejoró el rendimiento | [Mediciones y pruebas descartadas](instrucciones.md#medidas) |
+| Crear tu propio pueblo | [Primera manzana](instrucciones.md#otra) y [ejercicio con Node.js](instrucciones.md#ejemplo) |
 
-El ejemplo funciona sin dependencias externas. Este repositorio contiene documentación y un ejercicio independiente. No incluye el código ni los recursos del juego.
+Este repositorio reúne la documentación técnica. El ejercicio genera un plano SVG sin instalar dependencias. El código y los recursos del juego se mantienen por separado.
 
-Inspirado en la [guía de Palma de Open City](https://github.com/NicoRuedaA/open-city/blob/main/docs/aprendizaje/palma.md).
+Guía inspirada en el [cuaderno de aprendizaje de Palma de Open City](https://github.com/NicoRuedaA/open-city/blob/main/docs/aprendizaje/palma.md).
